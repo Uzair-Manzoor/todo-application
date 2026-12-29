@@ -1,0 +1,150 @@
+/* Responsive layouts for tablet and mobile screens */
+
+/* Tablet and mobile layout */
+@media (max-width: 760px) {
+  body {
+    padding: 32px 16px;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .task-title-field {
+    grid-column: 1 / -1;
+  }
+
+  .add-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 24px 12px;
+  }
+
+  .page-header {
+    gap: 13px;
+    margin-bottom: 22px;
+  }
+
+  .brand-mark {
+    width: 49px;
+    height: 49px;
+    flex-basis: 49px;
+    border-radius: 15px;
+    font-size: 25px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+  }
+
+  .task-panel,
+  .tasks-section {
+    padding: 20px 16px;
+    border-radius: 15px;
+  }
+
+  .section-heading,
+  .tasks-topline {
+    align-items: flex-start;
+  }
+
+  .today-chip {
+    padding: 6px 8px;
+    font-size: 8px;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .task-title-field {
+    grid-column: auto;
+  }
+
+  .form-field input,
+  .form-field select,
+  .button {
+    height: 46px;
+  }
+
+  .tasks-topline {
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .filters {
+    width: 100%;
+  }
+
+  .filter-button {
+    flex: 1;
+    text-align: center;
+  }
+
+  .task-list {
+    gap: 9px;
+    margin-top: 17px;
+  }
+
+  .task-card {
+    grid-template-columns: 20px minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 12px 10px;
+  }
+
+  .priority {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: start;
+    padding: 4px 8px;
+    font-size: 9px;
+  }
+
+  .task-main {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .task-check {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    align-self: start;
+    margin-top: 2px;
+  }
+
+  .task-actions {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+  }
+
+  .icon-button {
+    padding: 5px 6px;
+  }
+
+  .list-footer {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 360px) {
+  .today-chip {
+    display: none;
+  }
+
+  .task-main h3 {
+    font-size: 12px;
+  }
+
+  .task-actions {
+    gap: 0;
+  }
+}
