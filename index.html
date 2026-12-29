@@ -18,6 +18,38 @@
         <p class="subtitle">A little progress every day adds up.</p>
       </div>
     </header>
+    <section class="task-panel" aria-labelledby="add-task-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">GET THINGS DONE</p>
+          <h2 id="add-task-heading">Add a new task</h2>
+        </div>
+        <span class="today-chip">TODAY'S PLAN</span>
+      </div>
+
+      <form class="task-form" action="#" method="get">
+        <div class="form-field task-title-field">
+          <label for="task-title">Task title</label>
+          <input type="text" id="task-title" name="task-title" placeholder="What do you need to do?" required>
+        </div>
+        <div class="form-field">
+          <label for="due-date">Due date</label>
+          <input type="date" id="due-date" name="due-date" required>
+        </div>
+        <div class="form-field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button class="button button-primary add-button" type="submit">
+          <span aria-hidden="true">＋</span> Add Task
+        </button>
+      </form>
+      <p class="form-note">This is a front-end layout demonstration. Task storage and interactive controls require JavaScript.</p>
+    </section>
   </main>
 </body>
 </html>
