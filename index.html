@@ -18,6 +18,7 @@
         <p class="subtitle">A little progress every day adds up.</p>
       </div>
     </header>
+
     <section class="task-panel" aria-labelledby="add-task-heading">
       <div class="section-heading">
         <div>
@@ -49,6 +50,107 @@
         </button>
       </form>
       <p class="form-note">This is a front-end layout demonstration. Task storage and interactive controls require JavaScript.</p>
+    </section>
+
+    <section class="tasks-section" aria-labelledby="tasks-heading">
+      <div class="tasks-topline">
+        <div>
+          <p class="eyebrow">STAY ON TRACK</p>
+          <h2 id="tasks-heading">Your tasks <span class="task-count">05</span></h2>
+        </div>
+        <nav class="filters" aria-label="Filter tasks">
+          <a class="filter-button is-selected" href="#all-tasks" aria-current="page">All <span>5</span></a>
+          <a class="filter-button" href="#active-tasks">Active</a>
+          <a class="filter-button" href="#completed-tasks">Completed</a>
+        </nav>
+      </div>
+
+      <div class="task-list" id="all-tasks">
+        <article class="task-card">
+          <label class="task-check" aria-label="Mark Review project proposal as completed">
+            <input type="checkbox">
+            <span class="custom-checkbox" aria-hidden="true"></span>
+          </label>
+          <div class="task-main">
+            <h3>Review project proposal</h3>
+            <p class="task-meta"><span class="calendar-icon" aria-hidden="true">▦</span> Dec 28, 2026</p>
+          </div>
+          <span class="priority priority-high">High</span>
+          <div class="task-actions">
+            <button class="icon-button edit-button" type="button" aria-label="Edit Review project proposal">Edit</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Review project proposal">Delete</button>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <label class="task-check" aria-label="Mark Complete HTML assignment as completed">
+            <input type="checkbox">
+            <span class="custom-checkbox" aria-hidden="true"></span>
+          </label>
+          <div class="task-main">
+            <h3>Complete HTML assignment</h3>
+            <p class="task-meta"><span class="calendar-icon" aria-hidden="true">▦</span> Dec 29, 2026</p>
+          </div>
+          <span class="priority priority-medium">Medium</span>
+          <div class="task-actions">
+            <button class="icon-button edit-button" type="button" aria-label="Edit Complete HTML assignment">Edit</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Complete HTML assignment">Delete</button>
+          </div>
+        </article>
+
+        <article class="task-card completed-task" id="completed-tasks">
+          <label class="task-check" aria-label="Mark Organize workspace as not completed">
+            <input type="checkbox" checked>
+            <span class="custom-checkbox" aria-hidden="true"></span>
+          </label>
+          <div class="task-main">
+            <h3>Organize workspace</h3>
+            <p class="task-meta"><span class="calendar-icon" aria-hidden="true">▦</span> Dec 26, 2026</p>
+          </div>
+          <span class="priority priority-low">Low</span>
+          <div class="task-actions">
+            <button class="icon-button edit-button" type="button" aria-label="Edit Organize workspace">Edit</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Organize workspace">Delete</button>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <label class="task-check" aria-label="Mark Practice CSS flexbox as completed">
+            <input type="checkbox">
+            <span class="custom-checkbox" aria-hidden="true"></span>
+          </label>
+          <div class="task-main">
+            <h3>Practice CSS flexbox</h3>
+            <p class="task-meta"><span class="calendar-icon" aria-hidden="true">▦</span> Dec 30, 2026</p>
+          </div>
+          <span class="priority priority-medium">Medium</span>
+          <div class="task-actions">
+            <button class="icon-button edit-button" type="button" aria-label="Edit Practice CSS flexbox">Edit</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Practice CSS flexbox">Delete</button>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <label class="task-check" aria-label="Mark Read one chapter as completed">
+            <input type="checkbox">
+            <span class="custom-checkbox" aria-hidden="true"></span>
+          </label>
+          <div class="task-main">
+            <h3>Read one chapter</h3>
+            <p class="task-meta"><span class="calendar-icon" aria-hidden="true">▦</span> Jan 02, 2027</p>
+          </div>
+          <span class="priority priority-low">Low</span>
+          <div class="task-actions">
+            <button class="icon-button edit-button" type="button" aria-label="Edit Read one chapter">Edit</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Read one chapter">Delete</button>
+          </div>
+        </article>
+      </div>
+
+      <footer class="list-footer">
+        <span><span class="status-dot"></span> A fresh start, one task at a time.</span>
+        <span>05 tasks in your list</span>
+      </footer>
     </section>
   </main>
 </body>
